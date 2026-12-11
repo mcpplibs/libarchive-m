@@ -1,3 +1,5 @@
+> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/libarchive) as the `libarchive` feature (`import mcpplibs.mwrap.libarchive;`). This repository and its published packages stay as they are and get no new releases.
+
 # libarchive
 
 > libarchive, the multi-format archive and compression library, through C++23 modules.
