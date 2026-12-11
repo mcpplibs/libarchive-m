@@ -1,3 +1,5 @@
+> **本仓库已迁移。**它现在在 [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/libarchive) 中作为 `libarchive` feature 统一维护（`import mcpplibs.mwrap.libarchive;`）。本仓库和已发布的包保持原样，不再发布新版本。
+
 # libarchive
 
 > libarchive——多格式归档与压缩库，以 C++23 模块提供。
